@@ -47,6 +47,7 @@ cask "shottr"
 cask "spotify"
 cask "transmission"
 cask "yubico-authenticator"
+cask "zed"
 mas "Command X", id: 6448461551
 mas "Shareful", id: 1522267256
 mas "WireGuard", id: 1451685025
