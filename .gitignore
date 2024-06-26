@@ -1,3 +1,5 @@
 .ssh/id_*
 
+catppuccin/*/*
+
 git/gitignore/*
