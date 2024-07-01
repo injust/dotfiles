@@ -59,6 +59,17 @@
 [delta]
 	navigate = true
 
+	# Styles
+	commit-decoration-style = "#6c7086"  # Unbold and remove `box ul`
+	file-decoration-style = "#6c7086" box ul  # Add `box ul`
+	hunk-header-decoration-style = "#6c7086"  # Remove `box ul`
+
+[delta "dark"]
+	features = catppuccin-mocha
+
+[delta "light"]
+	features = catppuccin-latte
+
 [diff]
 	algorithm = histogram
 	colorMoved = dimmed-zebra
@@ -85,6 +96,9 @@
 
 [grep]
 	lineNumber = true
+
+[include]
+	path = catppuccin.gitconfig
 
 [init]
 	defaultBranch = main
