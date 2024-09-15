@@ -24,4 +24,6 @@ set -x LESS --quit-if-one-screen --RAW-CONTROL-CHARS
 # https://github.com/ryanoasis/nerd-fonts/wiki/FAQ-and-Troubleshooting#less-settings
 set -x LESSUTFCHARDEF e000-e09f:w,e0a0-e0bf:p,e0c0-f8ff:w,f0001-fffff:w
 
+set -x RIPGREP_CONFIG_PATH $XDG_CONFIG_HOME/.ripgreprc
+
 set -x VISUAL micro
