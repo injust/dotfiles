@@ -98,6 +98,9 @@
 	renames = copies
 	submodule = log
 
+[diff "plist"]
+	textconv = plutil -convert xml1 -o -
+
 [feature]
 	manyFiles = true
 
