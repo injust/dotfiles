@@ -34,6 +34,8 @@ set -x LESS --quit-if-one-screen --ignore-case --jump-target=.1 --LONG-PROMPT --
 set -x LESSSECURE 1
 # https://github.com/ryanoasis/nerd-fonts/wiki/FAQ-and-Troubleshooting#less-settings
 set -x LESSUTFCHARDEF e000-e09f:w,e0a0-e0bf:p,e0c0-f8ff:w,f0001-fffff:w
+# Stop bat from passing extra options to less (https://github.com/sharkdp/bat/blob/master/README.md#using-less-as-a-pager)
+set -x BAT_PAGER less $LESS
 
 # Unset inherited $MANPATH to stop macOS path_helper from prepending to man's standard search path (https://github.com/fish-shell/fish-shell/issues/10684)
 command -q /usr/libexec/path_helper; and set -ge MANPATH
