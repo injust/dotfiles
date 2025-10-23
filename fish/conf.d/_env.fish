@@ -27,6 +27,9 @@ set -x LESSSECURE 1
 # https://github.com/ryanoasis/nerd-fonts/wiki/FAQ-and-Troubleshooting#less-settings
 set -x LESSUTFCHARDEF e000-e09f:w,e0a0-e0bf:p,e0c0-f8ff:w,f0001-fffff:w
 
+# Unset inherited $MANPATH to stop macOS path_helper from prepending to man's standard search path (https://github.com/fish-shell/fish-shell/issues/10684)
+command -q /usr/libexec/path_helper; and set -ge MANPATH
+
 set -x PAGER bat --plain
 
 set -x PYTHONSTARTUP $XDG_CONFIG_HOME/.pythonrc.py
