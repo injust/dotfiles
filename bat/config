@@ -1,2 +1,4 @@
 --theme-dark="Catppuccin Mocha"
 --theme-light="Catppuccin Latte"
+
+--style=full,-changes,-numbers
