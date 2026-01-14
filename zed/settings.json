@@ -64,6 +64,18 @@
     "format_on_save": "on",
     "preferred_line_length": 120,
     "telemetry": { "diagnostics": false, "metrics": false },
+    // https://github.com/zed-industries/zed/discussions/46827
+    "read_only_files": [
+        // `detect_venv.directories`
+        ".env/",
+        "env/",
+        ".venv/",
+        "venv/",
+        // ty
+        "~/.cache/ty/vendored/typeshed/",
+        // uv
+        "~/.local/share/uv/python/"
+    ],
     "git": {
         "inline_blame": { "location": "status_bar", "show_commit_summary": true },
         "commit_view": { "expand_description": true },
