@@ -64,6 +64,14 @@
 	right-arrow = =>
 	tabs = 4
 
+	# Octicons
+	file-added-label = 
+	file-copied-label = 
+	file-modified-label = 
+	file-removed-label = 
+	file-renamed-label = 
+	hunk-label = 
+
 	# Styles
 	commit-decoration-style = "#6c7086"  # Unbold and remove `box ul`
 	file-decoration-style = "#6c7086" box ul  # Add `box ul`
