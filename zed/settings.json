@@ -41,6 +41,7 @@
     },
     "sticky_scroll": { "enabled": true },
     "search": { "focus_results_on_confirm": false },
+    "seed_search_query_from_cursor": "selection",
     "use_smartcase_search": true,
     "inlay_hints": {
         "enabled": true,
