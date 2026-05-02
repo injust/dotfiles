@@ -199,6 +199,9 @@
 [transfer]
 	fsckObjects = true
 
+[url "codeberg.org:"]
+	insteadOf = cb:
+
 [url "codecommit://"]
 	insteadOf = cc:
 
