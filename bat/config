@@ -1,3 +1,5 @@
+--wrap=never
+
 --theme-dark="Catppuccin Mocha"
 --theme-light="Catppuccin Latte"
 
