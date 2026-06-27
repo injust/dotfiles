@@ -8,6 +8,8 @@ fish/fisher_records
 
 git/gitignore/*
 
+homebrew/trust.json.lock
+
 micro/backups/
 micro/buffers/
 micro/palettero.cfg
