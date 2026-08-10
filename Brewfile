@@ -1,3 +1,4 @@
+tap "mdsakalu/tap"
 tap "neurosnap/tap"
 tap "oven-sh/bun"
 brew "asciinema"
@@ -86,6 +87,7 @@ cask "spotify"
 cask "transmission"
 cask "yubico-authenticator"
 cask "zed"
+cask "mdsakalu/tap/zsm", trusted: true
 mas "Command X", id: 6448461551
 mas "Shareful", id: 1522267256
 mas "WireGuard", id: 1451685025
