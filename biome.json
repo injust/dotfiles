@@ -1,0 +1,9 @@
+{
+    "$schema": "https://biomejs.dev/schemas/latest/schema.json",
+    "files": { "ignoreUnknown": true },
+    "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true, "defaultBranch": "main" },
+    "formatter": { "formatWithErrors": true, "lineWidth": 120, "expand": "never", "useEditorconfig": true },
+    "javascript": { "formatter": { "quoteStyle": "single", "semicolons": "asNeeded" } },
+    "json": { "parser": { "allowComments": true } },
+    "markdown": { "analyzeEmbeds": true }
+}
