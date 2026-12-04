@@ -1,0 +1,3 @@
+theme = "catppuccin"
+display_mode = "auto"
+no_update_check = false
