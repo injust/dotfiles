@@ -1,5 +1,5 @@
-function ll --description='alias ll=la -l --smart-group --git-repos --mounts' --wraps=eza
-    set -f options --long --smart-group --git-repos --mounts
+function ll --description='alias ll=la -l' --wraps=lez
+    set -f options --long
 
     if isatty stdout
         set -a options --classify=always --color=always --icons=always --hyperlink=always
