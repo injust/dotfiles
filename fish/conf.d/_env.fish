@@ -30,6 +30,8 @@ set -x MANPAGER moor
 # Unset inherited $MANPATH to stop macOS path_helper from prepending to man's standard search path (https://github.com/fish-shell/fish-shell/issues/10684)
 command -q /usr/libexec/path_helper; and set -ge MANPATH
 
+set -x MATURIN_NO_INSTALL_RUST 1
+
 set -x MOOR -no-linenumbers -quit-if-one-screen -tab-size=4 -terminal-fg -wrap
 
 set -x PAGER bat --plain
