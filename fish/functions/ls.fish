@@ -1,3 +1,3 @@
-function ls --description='alias ls=eza -F --icons --hyperlink' --wraps=eza
-    eza --classify --icons --hyperlink=auto $argv
+function ls --description='alias ls=lez -F' --wraps=lez
+    lez --classify $argv
 end

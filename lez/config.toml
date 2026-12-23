@@ -1,0 +1,10 @@
+[display]
+mounts = true
+smart_group = true
+hyperlink = "auto"
+
+[git]
+git_repos = true
+
+[icons]
+icons = "auto"

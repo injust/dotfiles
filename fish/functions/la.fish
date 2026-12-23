@@ -1,3 +1,3 @@
-function la --description='alias la=ls -a' --wraps=eza
+function la --description='alias la=ls -a' --wraps=lez
     _ls --all $argv
 end
